@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.Matix" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/matix_bg</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>

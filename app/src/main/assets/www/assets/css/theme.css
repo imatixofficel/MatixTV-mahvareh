@@ -1,0 +1,37 @@
+/* ============================================================
+   MatiX TV — theme tokens (Filimo-style: deep black + amber).
+   Change the look of the whole site from this one file.
+   ============================================================ */
+:root {
+  --font: 'Vazirmatn', Vazir, 'Segoe UI', Tahoma, system-ui, sans-serif;
+  --ui: 1;
+  --fs-base: clamp(13px, calc(0.55vw + 0.62vh + 6px), 30px);
+
+  --bg: #0e0e11;
+  --panel: rgba(17, 17, 21, .9);          /* big panels: guide, settings */
+  --ink: #ffffff;
+  --ink-dim: rgba(255, 255, 255, .66);
+  --accent: #ffb21a;                       /* amber  */
+  --accent-2: #ff7a00;                     /* orange */
+  --accent-ink: #1b1200;
+  --live: #ff3b47;
+  --ok: #4be39a;
+  --bad: #ff5d6c;
+  --gold: #f6d78b;
+
+  /* light liquid glass: low opacity, no blur by default */
+  --glass-fill: rgba(255, 255, 255, .075);
+  --glass-hi: rgba(255, 255, 255, .16);
+  --glass-edge: rgba(255, 255, 255, .20);
+  --glass-shadow: 0 .5rem 1.2rem rgba(0, 0, 0, .28);
+
+  --r-pill: 999px;
+  --r-card: 1.5rem;
+  --r-row: 1.1rem;
+  --btn: 3.3rem;
+  --btn-lg: 4.4rem;
+  --btn-xl: 6.4rem;
+  --btn-xxl: 8.4rem;
+  --ease: cubic-bezier(.2, .8, .2, 1);
+}
+body.tv { --btn: 4rem; --btn-lg: 5.2rem; }

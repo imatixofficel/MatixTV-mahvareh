@@ -1,0 +1,1 @@
+-keepclassmembers class ir.matix.tv.MainActivity$Native { @android.webkit.JavascriptInterface <methods>; }
