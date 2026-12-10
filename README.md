@@ -1,6 +1,11 @@
 # MatiX TV — برنامه‌ی Google TV / Android TV
-1. همین پوشه را (با محتوای داخلش، نه خود پوشه) در یک مخزن GitHub بگذار.
-2. تب Actions ← «Build APK» ← بعد از چند دقیقه سبز شد، روی آن بزن و پایین صفحه Artifacts ← MatiX-TV-apk را دانلود کن.
-3. داخل zip فایل `app-release.apk` است (کم‌حجم‌تر). اگر نبود، `app-debug.apk` را بردار.
-4. APK را روی فلش بریز؛ روی تلویزیون «Files by Google» را نصب کن، فلش را بزن و APK را باز کن (اجازه‌ی منبع ناشناس را بده).
-بعد از تغییر سایت: `./sync-web.sh` و دوباره push.
+
+## ساخت APK با GitHub
+1. در github.com یک مخزن (Repository) جدید بساز.
+2. محتوای همین پوشه را آپلود کن (Add file ← Upload files).
+3. **مهم:** پوشه‌ی `.github` چون با نقطه شروع می‌شود «مخفی» است و ممکن است آپلود نشود.
+   اگر در مخزن مسیر `.github/workflows/build-apk.yml` را نمی‌بینی:
+   Add file ← Create new file ← در کادر نام دقیقاً بنویس: `.github/workflows/build-apk.yml`
+   ← محتوای فایل `ONLY-IF-GITHUB-FOLDER-MISSING/build-apk.yml` را داخلش paste کن ← Commit.
+4. تب Actions ← «Build APK» ← بعد از چند دقیقه سبز شد، روی آن بزن، پایین صفحه Artifacts ← MatiX-TV-apk.
+5. داخل zip فایل `app-release.apk` (یا `app-debug.apk`) است. روی فلش بریز و با Files by Google روی تلویزیون نصب کن.
